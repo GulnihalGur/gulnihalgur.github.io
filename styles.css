@@ -129,3 +129,42 @@ p{ color: var(--text); opacity:.95; }
   .nav-list{ position: fixed; top:64px; right:16px; left:16px; display:none; flex-direction:column; padding:14px; background: rgba(10,10,15,.9); border:1px solid var(--border); border-radius:14px; }
   .nav-list.show{ display:flex; }
 }
+
+/* CV-aligned content and theme accessibility */
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body { line-height: 1.65; }
+.hero-inner { position: relative; z-index: 1; }
+.hero-art { pointer-events: none; }
+.hero-cta { flex-wrap: wrap; }
+.hero-title { line-height: 1.14; }
+.site-header { background: var(--bg); }
+.project-title a { color: var(--text); }
+.project-role { font-size: .875rem; color: var(--muted); margin: 0; }
+.project-body { padding: 24px; }
+.project-desc { line-height: 1.7; }
+.research-cover { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; padding: 32px; background: linear-gradient(135deg, #162c50, #0b1325); color: #e8e8ef; }
+.research-cover span { font-size: clamp(28px, 4vw, 42px); font-weight: 800; letter-spacing: .04em; }
+.research-cover small { font-size: 1rem; color: #b8c9e8; }
+.education-card { padding: 24px 0; border-bottom: 1px solid var(--border); }
+.skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; margin-top: 36px; }
+.skills-grid h3 { font-size: 1.125rem; }
+.nav-toggle span { background: var(--text); }
+.nav-list a:hover { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+@media (max-width: 900px) {
+  .nav-list { background: var(--card); }
+  .section { padding: 64px 20px; }
+}
+@media (max-width: 520px) {
+  .skills-grid { grid-template-columns: 1fr; }
+  .logo-text { font-size: .875rem; }
+  .hero { min-height: 78vh; }
+  .project-body { padding: 20px; }
+  .contact-card { min-width: 0; }
+  .contact-card p { overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}

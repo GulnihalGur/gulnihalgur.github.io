@@ -57,3 +57,11 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
 // Year
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Close the mobile menu after choosing a section.
+navList?.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navList.classList.remove('show');
+    navToggle?.setAttribute('aria-expanded', 'false');
+  });
+});
