@@ -168,3 +168,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Uploaded portrait: hide the surrounding collage without changing the photograph. */
+.portrait-crop { position: relative; width: 100%; aspect-ratio: 595 / 800; overflow: hidden; }
+.about .card .portrait-crop img { position: absolute; top: 0; left: -16.806723%; width: 134.453782%; max-width: none; height: 100%; object-fit: fill; }
+.arc-cover { background: #fff; }
+.project-cover.arc-cover img, .project-cover.liftup-cover img { object-fit: contain; }
+.liftup-cover { background: #34317a; }
