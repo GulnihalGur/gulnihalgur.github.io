@@ -175,3 +175,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .arc-cover { background: #fff; }
 .project-cover.arc-cover img, .project-cover.liftup-cover img { object-fit: contain; }
 .liftup-cover { background: #34317a; }
+
+/* Keep the supplied portrait's original proportions in a smaller frame. */
+.about .media .card { width: min(100%, 330px); margin-inline: auto; border-radius: 8px; }
+.portrait-crop { aspect-ratio: 494 / 648; }
+.about .card .portrait-crop img { position: static; width: 100%; max-width: 100%; height: auto; object-fit: contain; }
